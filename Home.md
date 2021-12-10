@@ -55,7 +55,7 @@ This template includes recommended extensions that improve formatting, testing, 
 
 - Formats Code with Opinionated Rules
 
-https://user-images.githubusercontent.com/25012869/125014266-5cd3aa80-e03b-11eb-8a5c-80708376b80a.mp4
+![](https://user-images.githubusercontent.com/25012869/125014266-5cd3aa80-e03b-11eb-8a5c-80708376b80a.mp4)
 
 #### [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) 🌐
 
