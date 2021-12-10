@@ -1,7 +1,3 @@
-[Use this template](https://github.com/ansipes/web-template/generate)
-
-# [Web Template](https://github.com/ansipes/mejo-web-template)
-
 This template improves the developer experience when using [Visual Studio Code](https://code.visualstudio.com/) and [GitHub](https://github.com).
 
 ## How to Use
