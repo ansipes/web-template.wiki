@@ -1,0 +1,1 @@
+[How to Use](https://github.com/ansipes/web-template/wiki/How-to-Use)
